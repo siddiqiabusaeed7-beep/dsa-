@@ -25,9 +25,9 @@ int main (void)
     
     enqueue(&q,10);enqueue(&q,20); enqueue(&q,30); enqueue(&q,40);
 
-    display(q);
+   display(q);
     dequeue(&q);
-
+    //printf("%d",dequeue(&q));
     
 
 }
@@ -47,7 +47,7 @@ void enqueue(struct queue* q , int x)
 
 void display(struct queue q)
 {
-    for (int i = 0; i<= q.rear; i++)
+    for (int i = q.front; i<= q.rear; i++)
     {
         printf("%d\n",q.Q[i]);
     }
