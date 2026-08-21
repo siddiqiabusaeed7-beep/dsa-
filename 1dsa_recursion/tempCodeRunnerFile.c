@@ -1,0 +1,1 @@
+return taylor(x , n-1) + p/f;
