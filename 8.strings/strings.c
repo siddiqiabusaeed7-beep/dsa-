@@ -8,6 +8,10 @@ int main (void)
     char A[]= "its a beautiful day";
     printf("%d",counter(A));
 }
+/*
+this is used to create a multiple
+ line comment in c in vs code
+*/
 
 int counter (char x[])
 {
@@ -22,6 +26,7 @@ int counter (char x[])
     count ++;
     return count;
 }
+"""   
 
 int validate (char x[])
 {

@@ -43,10 +43,12 @@ void enqueue(struct queue* q , int x)
 
 void display(struct queue q)
 {
-    while((q.rear+1)%q.size!=q.front)
+    int i = q.front+1;
+    while((i+1)%q.size!=q.front)
     {
-        printf("%d",q.Q[q.rear]);
+        printf("%d\n",q.Q[q.rear]);
         q.rear=(q.rear+1)%q.size;
+        i++;
     }
 
 }
